@@ -1,0 +1,36 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #04060d;
+  height: 100%;
+  overflow: hidden;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+#wrap {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(ellipse at 50% 40%, #0a1226 0%, #04060d 70%);
+}
+
+#game {
+  display: block;
+  max-width: 100vw;
+  max-height: calc(100vh - 28px);
+  background: #05070f;
+  box-shadow: 0 0 60px rgba(64, 120, 255, 0.12);
+}
+
+#hint {
+  height: 28px;
+  line-height: 28px;
+  color: #5f748f;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-align: center;
+  white-space: nowrap;
+}
